@@ -1,5 +1,7 @@
 # Talkpush AI Interview API
 
+[![talkpush/ai-interview-api MCP server](https://glama.ai/mcp/servers/talkpush/ai-interview-api/badges/score.svg)](https://glama.ai/mcp/servers/talkpush/ai-interview-api)
+
 Talkpush AI Interview API: run voice AI screening interviews over a simple REST API or MCP server, at a fixed price per completed interview.
 
 This repository has quickstart examples in cURL, Node.js and Python, plus a local stdio MCP server that AI agents can run to read the Talkpush developer docs and to build, start and read AI screening interviews in a Talkpush workspace.
@@ -10,6 +12,7 @@ This repository has quickstart examples in cURL, Node.js and Python, plus a loca
 - OpenAPI 3.1 spec: https://developers.talkpush.com/openapi.json
 - MCP server docs: https://developers.talkpush.com/mcp-server.html
 - Glama connector listing: https://glama.ai/mcp/connectors/com.talkpush.developers/ai-interview
+- Glama MCP server listing: https://glama.ai/mcp/servers/talkpush/ai-interview-api
 
 ## What the AI interview API does
 
