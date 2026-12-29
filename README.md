@@ -1,6 +1,8 @@
 # Talkpush AI Interview API
 
 [![talkpush/ai-interview-api MCP server](https://glama.ai/mcp/servers/talkpush/ai-interview-api/badges/score.svg)](https://glama.ai/mcp/servers/talkpush/ai-interview-api)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-talkpush-ai-interview-api-3c31e67e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-talkpush-ai-interview-api-3c31e67e)
+
 
 Talkpush AI Interview API: run voice AI screening interviews over a simple REST API or MCP server, at a fixed price per completed interview.
 
