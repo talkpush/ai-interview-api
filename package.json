@@ -1,0 +1,35 @@
+{
+  "name": "@talkpush/ai-interview-mcp",
+  "version": "1.0.0",
+  "description": "Talkpush AI Interview API: run voice AI screening interviews over a simple REST API or MCP server, at a fixed price per completed interview.",
+  "type": "module",
+  "bin": {
+    "talkpush-ai-interview-mcp": "./mcp-server/index.mjs"
+  },
+  "files": [
+    "mcp-server/",
+    "examples/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "homepage": "https://developers.talkpush.com/ai-interview-api.html",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/talkpush/ai-interview-api.git"
+  },
+  "keywords": [
+    "ai-interview-api",
+    "mcp",
+    "mcp-server",
+    "voice-ai",
+    "recruiting",
+    "talkpush"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3"
+  }
+}
